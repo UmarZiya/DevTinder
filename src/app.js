@@ -27,10 +27,7 @@ app.put('/profile',(req,res)=>{
     res.send('Profile Updated with PUT');
 })
 
-app.patch('/profile',(req,res)=>{
-    console.log("data is updated successfully");
-    res.send('Profile Updated with PATCH');
-})
+
 
 app.delete('/profile',(req,res)=>{
     console.log("data is deleted successfully");
